@@ -1,0 +1,11 @@
+:global(:root) {
+  --page-a-only-marker: red;
+}
+
+:global(body) {
+  overflow: hidden;
+}
+
+.pageA {
+  color: red;
+}
